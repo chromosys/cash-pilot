@@ -25,9 +25,8 @@ bank accounts and cash — with a clear answer to
 
 ## Status
 
-Version 1.0 is in preparation. The Android download
-(`Cash-Pilot.apk`) will be published here as a GitHub Release;
-the permanent download link will be:
+Version 1.0 is available. Download `Cash-Pilot.apk` from the
+latest GitHub Release. Permanent download link:
 
 https://github.com/chromosys/cash-pilot/releases/latest/download/Cash-Pilot.apk
 
