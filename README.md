@@ -25,7 +25,7 @@ bank accounts and cash — with a clear answer to
 
 ## Status
 
-Version 1.2 is available. Download `Cash-Pilot.apk` from the
+Version 1.3 is available. Download `Cash-Pilot.apk` from the
 latest GitHub Release. Permanent download link:
 
 https://github.com/chromosys/cash-pilot/releases/latest/download/Cash-Pilot.apk
