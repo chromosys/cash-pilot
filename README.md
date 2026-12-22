@@ -20,17 +20,16 @@ bank accounts and cash — with a clear answer to
   (User cannot change password), Admin approves all entries,
   Deposit/Withdraw are Admin only; User feeds cheques and bills
 - Unified Search across cheques, bills, payments and deposits
-- Import a Cheque Manager backup into Cash Pilot
+- Import a Cash Pilot backup
 - Cheque photos stay on your device only
 
 ## Status
 
-Version 1.3 is available. Download `Cash-Pilot.apk` from the
+Version 1.4 is available. Download `Cash-Pilot.apk` from the
 latest GitHub Release. Permanent download link:
 
 https://github.com/chromosys/cash-pilot/releases/latest/download/Cash-Pilot.apk
 
-Cash Pilot installs separately from Cheque Manager.
 
 ## Support
 
