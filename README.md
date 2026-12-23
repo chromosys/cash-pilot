@@ -16,23 +16,29 @@ bank accounts and cash — with a clear answer to
   cheque to a bill and it is counted once — no double count
 - Bills feed the forecast; they are not listed on Home
 - Every box tap pops its related cheques and decision data
-- **Admin / User roles:** Admin creates User username/password
-  (User cannot change password), Admin approves all entries,
-  Deposit/Withdraw are Admin only; User feeds cheques and bills
-- Unified Search across cheques, bills, payments and deposits
-- Import a Cash Pilot backup
-- Cheque photos stay on your device only
+- Arabic + English (switch in Settings), Qatar Riyal (QAR)
+- No account, no internet, no tracking — all data stays on your phone
+- Automatic daily backup (last 7) + manual export / restore to a file
 
-## Status
+## Download — permanent link (always latest)
 
-Version 1.7 is available. Download `Cash-Pilot.apk` from the
-latest GitHub Release. Permanent download link:
+**https://github.com/chromosys/cash-pilot/releases/latest/download/Cash-Pilot.apk**
 
-https://github.com/chromosys/cash-pilot/releases/latest/download/Cash-Pilot.apk
+This link never changes. It always downloads the newest version.
 
+## Install
 
-## Support
+1. Open the link above on your Android phone.
+2. Tap the downloaded `Cash-Pilot.apk` file.
+3. Allow "Install unknown apps" for your browser if Android asks.
+4. Install. Updates install over the old version — your data stays.
 
-chromosys001@gmail.com
+- Android 8.0 or newer
+- Version: 1.8
+- Size: under 1 MB
+- Works offline
 
-© 2026 ChromoSys. All rights reserved.
+## Updates
+
+The app checks for updates in Settings ("Check for updates"), or just
+open the permanent link above again and install over the old version.
