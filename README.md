@@ -34,7 +34,7 @@ This link never changes. It always downloads the newest version.
 4. Install. Updates install over the old version — your data stays.
 
 - Android 8.0 or newer
-- Version: 1.8
+- Version: 1.9
 - Size: under 1 MB
 - Works offline
 
