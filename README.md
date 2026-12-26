@@ -21,9 +21,9 @@ bank accounts and cash — with a clear answer to
 
 ## Download
 
-**[Download Cash-Pilot.apk](https://github.com/chromosys/cash-pilot/releases/latest/download/Cash-Pilot.apk)**
+**[Download Cheque-Manager.apk](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque-Manager.apk)**
 
-Version 2.1
+Version 2.2
 
 ## Install
 
